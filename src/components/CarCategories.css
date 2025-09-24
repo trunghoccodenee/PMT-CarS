@@ -1,0 +1,164 @@
+.car-categories {
+  background: white;
+  padding: 60px 0;
+}
+
+.categories-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1f2937;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.category-card {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  text-decoration: none;
+  color: inherit;
+  transform: translateY(-4px);
+}
+
+.category-image {
+  position: relative;
+  height: 160px;
+  background: white;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.car-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.category-icon {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(255, 140, 66, 0.3);
+  z-index: 2;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.category-info {
+  padding: 0;
+}
+
+.category-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #374151;
+  text-align: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  
+  .category-image {
+    height: 140px;
+  }
+}
+
+@media (max-width: 768px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  
+  .section-title {
+    font-size: 28px;
+  }
+  
+  .car-categories {
+    padding: 40px 0;
+  }
+  
+  .categories-container {
+    padding: 0 15px;
+  }
+  
+  .category-image {
+    height: 120px;
+  }
+  
+  .category-info {
+    padding: 16px;
+  }
+  
+  .category-name {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .section-title {
+    font-size: 24px;
+  }
+  
+  .category-image {
+    height: 100px;
+  }
+  
+  .category-info {
+    padding: 12px;
+  }
+  
+  .category-name {
+    font-size: 14px;
+  }
+  
+  .category-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+}
